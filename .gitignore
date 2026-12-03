@@ -1,0 +1,4 @@
+solver_tables.pkl
+__pycache__/
+*.pyc
+.venv/
